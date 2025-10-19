@@ -1,0 +1,33 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #121212;
+  color: #f0f0f0;
+  padding: 20px;
+}
+h2 {
+  color: #00e5ff;
+}
+.task {
+  background: #1e1e1e;
+  padding: 15px;
+  border-radius: 12px;
+  margin-bottom: 20px;
+  box-shadow: 0 0 10px rgba(0,229,255,0.4);
+}
+button {
+  background: #00e5ff;
+  border: none;
+  color: #121212;
+  padding: 8px 15px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+}
+button:hover {
+  background: #00b8cc;
+}
+.output {
+  margin-top: 10px;
+  color: #ffeb3b;
+  white-space: pre-wrap;
+}
